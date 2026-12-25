@@ -2,7 +2,7 @@
 title: "Who is the Issuer of Self-Issuing Money?"
 author: "Zahnentferner"
 date: "2026-09-27"
-image: "/images/autonomous-stablecoin-car.svg"
+image: "/images/autonomous-stablecoin-car.png"
 excerpt: "A technical insight that continues being overlooked by current cryptocurrency regulations."
 ---
 
